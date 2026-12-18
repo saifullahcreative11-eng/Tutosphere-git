@@ -1,0 +1,31 @@
+# Teacher profile page: draft spec
+
+Based on eTutors' profile page (`/tutor/profile/{id}`), plus the gaps it leaves.
+
+## URL and SEO
+
+- URL: `/teachers/{first-last}-{subject}`, for example `/teachers/ayesha-khan-o-level-chemistry`. Readable, not a numeric ID.
+- Title: `{Name}, O Level {Subject} Teacher (Online) | TutoSphere`
+- Schema: `Person` plus `EducationalOccupationalCredential`. Add `Review` only once there are real reviews.
+
+## Sections
+
+| Section | eTutors has it | TutoSphere |
+|---|---|---|
+| Photo, name, verified badge | ✅ | ✅ |
+| Qualifications and university | ✅ | ✅ |
+| Years of experience and schools taught at | Partly | ✅ Name the schools |
+| Subjects × levels × boards | ✅ (messy) | ✅ Clean, with syllabus codes |
+| Availability | Time bands | Time bands plus days |
+| **Intro video (60-90 sec)** | ❌ | ✅ |
+| **Fee band in PKR** | ❌ | ✅ `[decide]` |
+| **Student results** (grades achieved) | ❌ | ✅ |
+| Languages (English, Urdu, Punjabi and so on) | ❌ | ✅ |
+| Teaching approach (short, in the teacher's own words) | Free-text bio | ✅ Guided 3 questions |
+| Reviews | ✅ (mostly empty) | ✅ Only verified students |
+| Book free trial CTA plus WhatsApp | ✅ | ✅ |
+
+## Open questions
+
+- Will the site show individual teacher profiles at all, or only "our teachers" cards? Some academies hide teachers so families can't hire them directly.
+- Will fees vary by teacher or be fixed by level?
